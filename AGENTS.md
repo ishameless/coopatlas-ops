@@ -23,8 +23,7 @@ starting point when this repo is cloned alone.
   values only.
 - Do not dispatch production work or mutate external services without explicit
   authorization.
-- Do not commit or push unless the human explicitly asks. Stage explicit paths
-  only when authorized.
+- Commit your own coherent slice as soon as it is verified - do not wait for the human to say commit. Stage explicit paths only, never `git add -A`. Never push, tag, deploy, or amend unless the human asks.
 - Document Ops setup, configuration, contracts, and gotchas in this repository.
 
 ## Verification
